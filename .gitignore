@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.env*
+data/
+recordings/
+embeddings/
+models/
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.npz
+*.npy
+*.pt
+*.onnx
+*.sqlite*
